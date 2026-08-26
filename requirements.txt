@@ -1,0 +1,7 @@
+# Add project dependencies here
+pandas
+numpy
+scikit-learn
+nltk
+torch
+transformers
